@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check db.js)",
+      "Bash(node --check sensors.js)",
+      "Bash(node --check store.js)",
+      "Bash(node --check pages.js)",
+      "Bash(node --check sw.js)",
+      "Bash(node --check ui.js)",
+      "Bash(node --check app.js)",
+      "Bash(git rm *)",
+      "Bash(git commit *)",
+      "Bash(git config *)",
+      "Bash(vercel --version)",
+      "Bash(vercel --prod --yes)",
+      "Bash(vercel --prod --yes --name contapassi)",
+      "Bash(vercel ls *)",
+      "Bash(du -sh *)",
+      "Bash(vercel curl *)",
+      "Bash(mv \"C:\\\\Users\\\\chefn\\\\Downloads\\\\conta passi/api/auth.js\" \"C:\\\\Users\\\\chefn\\\\Downloads\\\\conta passi/api/auth/[...action].js\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\chefn\\\\Downloads\\\\conta passi/api/auth\" && mv \"C:\\\\Users\\\\chefn\\\\Downloads\\\\conta passi/api/auth.js\" \"C:\\\\Users\\\\chefn\\\\Downloads\\\\conta passi/api/auth/[...action].js\")",
+      "Bash(curl -X POST -H \"Content-Type: application/json\" -d '{\"email\":\"test@test.com\",\"otp\":\"123456\"}' https://contapassi-two.vercel.app/api/auth/otp)",
+      "Bash(curl https://contapassi-two.vercel.app/api/heartbeat)",
+      "Bash(curl https://contapassi-two.vercel.app)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(git add *)",
+      "Bash(curl -s https://contapassi-two.vercel.app)",
+      "Bash(cd \"C:\\\\Users\\\\chefn\\\\Downloads\\\\conta passi\" && mkdir -p \"netlify/functions/auth\" && cp \"api/auth/[...action].js\" \"netlify/functions/auth/auth.js\" && cp \"api/heartbeat.js\" \"netlify/functions/heartbeat.js\" && cp \"api/config.js\" \"netlify/functions/config.js\")",
+      "Bash(curl -sI https://contapassi.netlify.app/)"
+    ]
+  }
+}
